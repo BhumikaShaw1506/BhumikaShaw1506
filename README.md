@@ -29,10 +29,7 @@
 - Problem Solving  
 - Basic Statistics & Linear Algebra  
 
----
 
-## 📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BhumikaShaw1506&show_icons=true&theme=default)
 
 ---
 
